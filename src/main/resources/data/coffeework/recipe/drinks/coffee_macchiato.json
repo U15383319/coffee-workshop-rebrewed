@@ -12,10 +12,13 @@
       "item": "coffeework:cup"
     },
     {
-      "item": "coffeework:syrup_chocolate"
+      "item": "coffeework:syrup_brown"
     },
     {
       "item": "coffeework:milk_form"
+    },
+    {
+      "item": "coffeework:caramel"
     }
   ],
   "result": {
