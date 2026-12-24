@@ -1,5 +1,13 @@
 # Coffee Workshop: Rebrewed
 
+## 1.1.1+forge.1.20.1
+
+- Added optional JEED status effect descriptions for Relaxed, Caffeine and Golden Heart across English, Simplified Chinese and Japanese.
+- Added matcha cake crafting, fixed caramel macchiatos and removed obsolete GUI and soda textures.
+- Polished Patchouli guidebook pages, advancement descriptions and effect tooltips, and fixed the English `Sparkling Americano` spelling.
+- Refined the iron plate texture to better match vanilla iron ingots and completed the three-sparkle layout on the Caffeine effect icon.
+- Updated repository and issue tracker URLs to `coffee-workshop-rebrewed`.
+
 ## 1.1.0+forge.1.20.1
 
 **Minecraft 1.20.1 · Forge 47.3.0 or later in the 47.x series · Java 17**

@@ -31,4 +31,4 @@ Additional recipes and drink effects depend on the mods available for your loade
 
 An unofficial port of [Coffee Workshop](https://github.com/0999312/CoffeeWorkshop) by **langball** and the MCMOD Modding Group (Syameimaru_Zheng and Limuliya.Izefia.lillian). Port and artwork by **Gvxwsur**.
 
-[Source](https://github.com/U15383319/CoffeeWorkShop-Unofficial) · [Report an issue](https://github.com/U15383319/CoffeeWorkShop-Unofficial/issues) · [LGPL-3.0-or-later](https://github.com/U15383319/CoffeeWorkShop-Unofficial/blob/master/LICENSE.txt) · [Original MIT notices](https://github.com/U15383319/CoffeeWorkShop-Unofficial/blob/master/THIRD_PARTY_NOTICES.txt)
+[Source](https://github.com/U15383319/coffee-workshop-rebrewed) · [Report an issue](https://github.com/U15383319/coffee-workshop-rebrewed/issues) · [LGPL-3.0-or-later](https://github.com/U15383319/coffee-workshop-rebrewed/blob/master/LICENSE.txt) · [Original MIT notices](https://github.com/U15383319/coffee-workshop-rebrewed/blob/master/THIRD_PARTY_NOTICES.txt)

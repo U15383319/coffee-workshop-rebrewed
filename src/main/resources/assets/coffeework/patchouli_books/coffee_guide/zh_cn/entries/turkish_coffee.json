@@ -7,17 +7,17 @@
     {
       "type": "patchouli:crafting",
       "recipe": "coffeework:turkey_coffee_pot",
-      "text": "用铜锭与木棍合成土耳其咖啡壶，这是一条独立于意式咖啡机的传统明火煮制路线。"
+      "text": "用铜锭与木棍即可合成土耳其咖啡壶，无需咖啡机，用明火就能煮出传统风味的咖啡。"
     },
     {
       "type": "patchouli:crafting",
       "recipe": "coffeework:turkey_coffee_pot_unheated",
-      "text": "在壶中加入咖啡粉、香料、糖与水桶后，放入熔炉、烟熏炉或篝火加热至萃取完成。"
+      "text": "在壶中加入咖啡粉、香料、糖与一桶水后，放入熔炉、烟熏炉或篝火中加热至萃取完成。"
     },
     {
       "type": "patchouli:crafting",
       "recipe": "coffeework:drinks/coffee_turkey",
-      "text": "将萃取完成的土耳其咖啡壶与杯子合成即可倒出土耳其咖啡并返还空壶，饮用可获得更浓烈的提神、急迫、迅捷与抗火增益。"
+      "text": "将萃取完成的土耳其咖啡壶与杯子合成，即可倒出土耳其咖啡并返还空壶。饮用后可获得更强的速度与急迫效果，以及短暂的抗火增益。"
     }
   ]
 }
