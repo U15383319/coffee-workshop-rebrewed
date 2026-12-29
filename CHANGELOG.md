@@ -1,10 +1,5 @@
 # Coffee Workshop: Rebrewed
 
-## Unreleased
-
-- Changed blueberry bushes and coffee trees to bonemealable bushes so right-click harvesting works alongside Quark's Simple Harvest and other crop-harvesting mods, adding picking sounds, model-matched hitboxes, and Jade growth tooltips.
-- Updated mature blueberry bushes to also drop blueberries when broken.
-
 ## 1.1.1+forge.1.20.1
 
 - Added optional JEED status effect descriptions for Relaxed, Caffeine and Golden Heart across English, Simplified Chinese and Japanese.
@@ -12,6 +7,8 @@
 - Polished Patchouli guidebook pages, advancement descriptions and effect tooltips, and fixed the English `Sparkling Americano` spelling.
 - Refined the iron plate texture to better match vanilla iron ingots and completed the three-sparkle layout on the Caffeine effect icon.
 - Updated repository and issue tracker URLs to `coffee-workshop-rebrewed`.
+- Changed blueberry bushes and coffee trees to bonemealable bushes so right-click harvesting works alongside Quark's Simple Harvest and other crop-harvesting mods, adding picking sounds, model-matched hitboxes, and Jade growth tooltips.
+- Updated mature blueberry bushes to also drop blueberries when broken.
 
 ## 1.1.0+forge.1.20.1
 
