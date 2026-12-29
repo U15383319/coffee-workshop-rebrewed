@@ -666,6 +666,7 @@
   "jade.coffeework.cold_brew.drained": "Cold brew stage: bottled",
   "config.jade.plugin_coffeework.machine_progress": "Machine Processing Progress",
   "config.jade.plugin_coffeework.cold_brew_stage": "Cold Brew Stage",
+  "config.jade.plugin_coffeework.bush_growth": "Bush Growth",
   "advancement.coffeework.root": "Coffee Workshop",
   "advancement.coffeework.root.desc": "From a single seed to a workshop filled with aroma.",
   "advancement.coffeework.first": "The First Coffee Seed",

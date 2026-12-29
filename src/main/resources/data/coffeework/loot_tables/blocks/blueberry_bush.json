@@ -15,6 +15,25 @@
         }
       ],
       "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "coffeework:blueberry_bush",
+          "properties": {
+            "age": "3"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "coffeework:blueberry"
+        }
+      ],
+      "rolls": 1.0
     }
   ],
   "random_sequence": "coffeework:blocks/blueberry_bush"

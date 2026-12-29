@@ -666,6 +666,7 @@
   "jade.coffeework.cold_brew.drained": "水出し段階：抽出済み",
   "config.jade.plugin_coffeework.machine_progress": "機械の加工進捗",
   "config.jade.plugin_coffeework.cold_brew_stage": "水出し段階",
+  "config.jade.plugin_coffeework.bush_growth": "低木の成長度",
   "advancement.coffeework.root": "コーヒーワークショップ",
   "advancement.coffeework.root.desc": "一粒の種から、香り満ちる工房へ。",
   "advancement.coffeework.first": "最初の一粒",

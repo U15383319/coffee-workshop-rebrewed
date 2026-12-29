@@ -175,4 +175,49 @@ public final class CoffeeGameTests {
         }
         helper.succeed();
     }
+
+    @GameTest(template = "empty")
+    public static void bushHarvesting(GameTestHelper helper) {
+        var level = helper.getLevel();
+        var player = helper.makeMockSurvivalPlayer();
+        for (var entry : List.of(List.of("blueberry_bush", "blueberry"), List.of("coffee_tree", "coffee_seeds"))) {
+            String blockId = entry.get(0);
+            String dropId = entry.get(1);
+            var local = new BlockPos(1, 2, 1);
+            var pos = helper.absolutePos(local);
+            helper.setBlock(local.below(), Blocks.DIRT);
+            var block = ModBlocks.get(blockId).get();
+            helper.assertTrue(!(block instanceof net.minecraft.world.level.block.CropBlock)
+                    && block instanceof net.minecraft.world.level.block.BushBlock
+                    && block instanceof net.minecraft.world.level.block.BonemealableBlock,
+                    blockId + " should be a bonemealable bush rather than CropBlock");
+            var bush = (net.langball.coffee.block.FourStageCropBlock) block;
+            helper.setBlock(local, bush.getStateForAge(0));
+            for (int age = 1; age <= bush.getMaxAge(); age++) {
+                bush.performBonemeal(level, level.random, pos, level.getBlockState(pos));
+                helper.assertTrue(bush.getAge(level.getBlockState(pos)) == age, blockId + " bonemeal age " + age);
+            }
+            var hit = new net.minecraft.world.phys.BlockHitResult(
+                    net.minecraft.world.phys.Vec3.atCenterOf(pos), Direction.UP, pos, false);
+            var result = level.getBlockState(pos).use(level, player, net.minecraft.world.InteractionHand.MAIN_HAND, hit);
+            helper.assertTrue(result.consumesAction(), blockId + " harvest failed");
+            helper.assertTrue(bush.getAge(level.getBlockState(pos)) == 1, blockId + " should reset to age 1");
+            var drops = level.getEntitiesOfClass(net.minecraft.world.entity.item.ItemEntity.class,
+                    new net.minecraft.world.phys.AABB(pos).inflate(1.0));
+            helper.assertTrue(drops.stream().anyMatch(e -> e.getItem().is(ModItems.get(dropId).get())),
+                    blockId + " did not drop " + dropId);
+            drops.forEach(net.minecraft.world.entity.Entity::discard);
+            if (blockId.equals("blueberry_bush")) {
+                helper.setBlock(local, bush.getStateForAge(bush.getMaxAge()));
+                level.destroyBlock(pos, true);
+                var breakDrops = level.getEntitiesOfClass(net.minecraft.world.entity.item.ItemEntity.class,
+                        new net.minecraft.world.phys.AABB(pos).inflate(1.0));
+                helper.assertTrue(breakDrops.stream().anyMatch(e -> e.getItem().is(ModItems.get("blueberry").get()))
+                        && breakDrops.stream().anyMatch(e -> e.getItem().is(ModItems.get("blueberry_bush").get())),
+                        "Breaking mature blueberry_bush should drop both bush and blueberry");
+                breakDrops.forEach(net.minecraft.world.entity.Entity::discard);
+            }
+        }
+        helper.succeed();
+    }
 }
