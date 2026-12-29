@@ -691,6 +691,7 @@
   "jade.coffeework.cold_brew.drained": "冷萃阶段：已取液",
   "config.jade.plugin_coffeework.machine_progress": "机器加工进度",
   "config.jade.plugin_coffeework.cold_brew_stage": "冷萃阶段",
+  "config.jade.plugin_coffeework.bush_growth": "灌木生长进度",
   "advancement.coffeework.root": "咖啡工坊",
   "advancement.coffeework.root.desc": "从一粒种子，到一间飘香的工坊。",
   "advancement.coffeework.first": "第一粒咖啡种",

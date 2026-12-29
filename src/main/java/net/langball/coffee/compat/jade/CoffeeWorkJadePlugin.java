@@ -1,6 +1,7 @@
 package net.langball.coffee.compat.jade;
 
 import net.langball.coffee.block.ColdBrewPotBlock;
+import net.langball.coffee.block.FourStageCropBlock;
 import net.langball.coffee.block.MachineBlock;
 import net.langball.coffee.block.entity.MachineBlockEntity;
 import snownee.jade.api.IWailaClientRegistration;
@@ -19,5 +20,6 @@ public final class CoffeeWorkJadePlugin implements IWailaPlugin {
     public void registerClient(IWailaClientRegistration registration) {
         registration.registerBlockComponent(MachineProgressProvider.INSTANCE, MachineBlock.class);
         registration.registerBlockComponent(ColdBrewStageProvider.INSTANCE, ColdBrewPotBlock.class);
+        registration.registerBlockComponent(BushGrowthProvider.INSTANCE, FourStageCropBlock.class);
     }
 }
