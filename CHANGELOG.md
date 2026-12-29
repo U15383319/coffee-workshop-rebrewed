@@ -1,5 +1,10 @@
 # Coffee Workshop: Rebrewed
 
+## Unreleased
+
+- Changed blueberry bushes and coffee trees to bonemealable bushes so right-click harvesting works alongside Quark's Simple Harvest and other crop-harvesting mods, adding picking sounds, model-matched hitboxes, and Jade growth tooltips.
+- Updated mature blueberry bushes to also drop blueberries when broken.
+
 ## 1.1.1+neoforge.1.21.1
 
 - Added optional JEED status effect descriptions for Relaxed, Caffeine and Golden Heart across English, Simplified Chinese and Japanese.
